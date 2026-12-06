@@ -32,7 +32,7 @@
 ![Arty](https://img.shields.io/badge/FPGA-Arty%20A7--35T-B71C1C?style=flat-square)
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)
-![Team](https://img.shields.io/badge/team-8%20members-blue?style=flat-square)
+![Team](https://img.shields.io/badge/team-10%20members-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-green?style=flat-square)
 ![Open Source EDA](https://img.shields.io/badge/EDA%20tools-100%25%20free-brightgreen?style=flat-square)
 
