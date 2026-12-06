@@ -36,7 +36,7 @@
 ![License](https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-green?style=flat-square)
 ![Open Source EDA](https://img.shields.io/badge/EDA%20tools-100%25%20free-brightgreen?style=flat-square)
 
-**Team Short Circuit · NIT Rourkela · B.Tech 3rd Year · October 2026**
+**Team Short Circuit · NIT Rourkela · B.Tech 3rd Year · 2026-27**
 
 </div>
 
