@@ -1,0 +1,6 @@
+build*/
+export*/
+data/synth/
+data/split_synth.json
+__pycache__/
+preview.png
